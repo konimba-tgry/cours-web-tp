@@ -1,6 +1,6 @@
 # Cours Web et Programmation - TP
 
-Mes travaux pratiques de licence Génie Informatique (FST Fès) : HTML, CSS, JavaScript et Python.
+Mes travaux pratiques d'étudiant en cycle ingénieur IA et Machine Learning (INNIA, Settat) : HTML, CSS, JavaScript et Python.
 
 ## Contenu
 
