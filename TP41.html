@@ -1,0 +1,49 @@
+<!Doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+     <title> verfification identite</title>
+  </head>  
+   <body>
+    <form>
+  <p>   <label for="nom"> Nom: </label>
+    <input type="text" name="NOM" id="nom"/>
+ 	</p>
+             
+  <p>
+	 <label for="password"> password: </label>
+     <input type="pass" name="pass" id="password"/>
+    </p>
+             
+
+            <input type="submit" value="Soumettre le formulaire" onclick="login()">   
+
+             <p id="message"></p>
+            <script>
+function login() {
+    
+    const correctUsername = "admin";
+    const correctPassword = "1234566";
+
+    
+    const username = document.getElementById("nom").value;
+    const password = document.getElementById("password").value;
+
+    
+    if (username === correctUsername && password === correctPassword) {
+        document.getElementById("message").innerText = "Connexion réussie";
+    } else {
+        document.getElementById("message").innerText = "Login failed";
+    }
+}
+</script>
+
+
+
+
+
+
+
+    </form>
+   </body> 
+   </html>

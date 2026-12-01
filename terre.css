@@ -1,0 +1,11 @@
+.d{
+  border: 4px wheat solid ;
+  background-color: aqua;
+  padding: 10px;
+ text-align: center;
+ margin: 10px auto;
+ width: 100%;
+ box-sizing: border-box;
+ border-radius: 10px;
+ border-collapse: collapse;
+}

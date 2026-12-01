@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body>
+    <h1> inscription etudiante</h1>
+    <form method="post" action="#" onsubmit="return valider()">
+      <label for="nom">nom complet</label>
+      <input type="text" id="nom" name="nom" required placeholder="ex: Bnali mohammed">
+   
+      <br>
+      <label for="mail">e-mail</label>
+      <input type="email" id="mail" name="mail">    <br>
+      <label for="mdp">mot de passe </label>
+      <input type="password" id="mdp" name="mdp" placeholder="minimum 6 caractère">    <br>
+      <label for="f">filière </label>
+      <select name="filiere" id="filiere">
+        <option value="GI"> GI </option>
+        <option value="GMC"> GMC </option>
+        <option value="GE"> GE </option>
+        <option value="MP"> MP </option>
+      </select>
+      <label for="s">SEXE </label>
+      <input type="radio" id="m" name="s">
+       <label for="m">masculin </label>
+       <input type="radio" id="f" name="s">
+       <label for="f">feminin </label>
+      <br>
+      <label for="reglement">accepter le reglement </label>
+      <input type="checkbox" id="reglement">
+      <input type="submit" value="S'inscrire">
+<input type="reset" value="Réinitialiser">
+     
+    </form>
+      
+    
+   <script src="script.js"></script>
+  </body>
+
+</html>

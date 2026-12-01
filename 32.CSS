@@ -1,0 +1,84 @@
+body {
+    font-family: monospace;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+h1 span {
+    font-size: 13px;
+    color: gray;
+    font-weight: normal;
+}
+
+.boutons {
+  
+    margin: 15px 0;
+}
+
+.boutons button {
+    padding: 8px 16px;
+    margin-right: 8px;
+    border: 1px solid #333;
+    
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.styletableau {
+  border: #333 solid;
+
+    width: 100%;
+    font-size: 13px;
+}
+
+.styletableau th,
+.styletableau td {
+    border: 1px solid black;
+    padding: 6px 10px;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.styletableau thead th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+.styletableau img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.styletableau a {
+    color: blue;
+    font-size: 12px;
+}
+.btn1 {
+    background-color: #e74c3c; 
+}
+
+.btn2 {
+    background-color: #256e9f; 
+    color: rgba(226, 216, 216, 0.895);
+}
+
+.btn3 {
+    background-color: #2ecc71; 
+    color: white;
+}
+td span{
+  padding: 5 px 2 px;
+    margin-right: 3px;
+    border: 1px solid #333;
+    background-color: rgb(222, 97, 8);
+    cursor: pointer;
+    font-size: 9px;
+
+}
